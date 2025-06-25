@@ -47,7 +47,6 @@ passport.use(new MagicLinkStrategy({
     });
   });
 }));
-
 passport.serializeUser(function(user, cb) {
   process.nextTick(function() {
     cb(null, { id: user.id, email: user.email });
