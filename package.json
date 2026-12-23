@@ -41,7 +41,7 @@
     "dotenv": "^8.6.0",
     "ejs": "^5.0.1",
     "express": "^4.22.3",
-    "express-session": "^1.18.1",
+    "express-session": "^1.18.2",
     "http-errors": "~1.6.3",
     "mkdirp": "^1.0.4",
     "morgan": "~1.12.1",
