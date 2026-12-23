@@ -40,7 +40,7 @@
     "debug": "~2.6.9",
     "dotenv": "^8.6.0",
     "ejs": "^3.1.10",
-    "express": "^4.21.2",
+    "express": "^4.22.3",
     "express-session": "^1.18.1",
     "http-errors": "~1.6.3",
     "mkdirp": "^1.0.4",
