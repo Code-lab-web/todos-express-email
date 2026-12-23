@@ -39,7 +39,7 @@
     "csurf": "^1.2.2",
     "debug": "~2.6.9",
     "dotenv": "^8.6.0",
-    "ejs": "^3.1.10",
+    "ejs": "^5.0.1",
     "express": "^4.22.3",
     "express-session": "^1.18.1",
     "http-errors": "~1.6.3",
